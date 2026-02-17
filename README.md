@@ -339,6 +339,4 @@ We welcome contributions to SentinelAI! Here is the recommended development work
 
 **Note:** This extension is designed to enhance privacy awareness. Always review the privacy policies of any AI services you use.
 
-
-#   S e n t i n e l - A I - p u b l i c - d e p l o y m e n t  
  
